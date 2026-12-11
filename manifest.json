@@ -1,13 +1,13 @@
 {
-  "name": "Shopping Online",
-  "short_name": "Shopping",
-  "description": "Shopping Online",
+  "name": "LinlinShop",
+  "short_name": "LinlinShop",
+  "description": "LinlinShop",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#FFFFFF",
-  "theme_color": "#4F46E5",
+  "theme_color": "#937DD3",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
